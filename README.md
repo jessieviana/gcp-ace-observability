@@ -9,3 +9,5 @@ Aqui eu guardo os labs de observabilidade do Google Cloud que faço enquanto est
 | [Service Monitoring](03-service-monitoring/) | Deploy no App Engine, SLO de disponibilidade (99,5%), alerta de burn rate e teste de erro |
 | [Análise de dados de registros](04-analise-de-registros/) | GKE + Online Boutique, log bucket, sink (`k8s_container`) e consultas SQL no Observability Analytics |
 | [Cloud Audit Logs](05-cloud-audit-logs/) | Data Access logs no Cloud Storage, atividade de admin/dados, inspeção no Logs Explorer e `gcloud logging read` |
+
+> **Nota sobre os prints:** o ID do projeto e a conta exibidos nas capturas são temporários do ambiente de laboratório (Google Skills), descartados logo após o término da prática. Em um ambiente real, esses identificadores não seriam expostos publicamente.
