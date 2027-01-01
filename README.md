@@ -5,7 +5,7 @@ Aqui eu guardo os labs de observabilidade do Google Cloud que faço enquanto est
 | Lab | O que pratiquei |
 |---|---|
 | [Monitoramento de vários projetos](01-monitoramento-multiprojeto/) | Escopo de métricas, grupos, verificação de disponibilidade, alerta e painel |
-| [Alertas](https://github.com/jessieviana/gcp-ace-observability/blob/main/02-alertas) | Deploy no App Engine, política de alerta de latência, notificação por e-mail e análise de registros |
+| [Alertas](02-alertas/) | Deploy no App Engine, política de alerta de latência, notificação por e-mail e análise de registros |
 | [Service Monitoring](03-service-monitoring/) | Deploy no App Engine, SLO de disponibilidade (99,5%), alerta de burn rate e teste de erro |
 | [Análise de dados de registros](04-analise-de-registros/) | GKE + Online Boutique, log bucket, sink (`k8s_container`) e consultas SQL no Observability Analytics |
 | [Cloud Audit Logs](05-cloud-audit-logs/) | Data Access logs no Cloud Storage, atividade de admin/dados, inspeção no Logs Explorer e `gcloud logging read` |
