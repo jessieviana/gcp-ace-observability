@@ -6,3 +6,5 @@ Aqui eu guardo os labs de observabilidade do Google Cloud que faço enquanto est
 |---|---|
 | [Monitoramento de vários projetos](01-monitoramento-multiprojeto/) | Escopo de métricas, grupos, verificação de disponibilidade, alerta e painel |
 | [Alertas](https://github.com/jessieviana/gcp-ace-observability/blob/main/02-alertas) | Deploy no App Engine, política de alerta de latência, notificação por e-mail e análise de registros |
+| [Service Monitoring](03-service-monitoring/) | Deploy no App Engine, SLO de disponibilidade (99,5%), alerta de burn rate e teste de erro |
+
